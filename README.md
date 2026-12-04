@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 1 | 1 | 2 | 0 | 2 |
-| last60d | 2026-10-03 | 0 | 4 | 1 | 4 | 0 | 12 |
-| 90d | 2026-09-03 | 0 | 4 | 1 | 7 | 0 | 14 |
-| last180d | 2026-06-05 | 1 | 9 | 1 | 18 | 3 | 29 |
-| 360d | 2025-12-07 | 2 | 32 | 1 | 46 | 4 | 95 |
-| last720d | 2024-12-12 | 4 | 57 | 1 | 118 | 4 | 213 |
+| 30d | 2026-11-04 | 0 | 1 | 1 | 2 | 0 | 2 |
+| last60d | 2026-10-05 | 0 | 4 | 1 | 4 | 0 | 12 |
+| 90d | 2026-09-05 | 0 | 4 | 1 | 7 | 0 | 14 |
+| last180d | 2026-06-07 | 1 | 9 | 1 | 17 | 3 | 29 |
+| 360d | 2025-12-09 | 2 | 32 | 1 | 46 | 4 | 95 |
+| last720d | 2024-12-14 | 4 | 57 | 1 | 117 | 4 | 213 |
 
 ## Release assets
 
@@ -74,7 +74,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **90** distros on [repology.org](https://repology.org/project/cava). **31** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
+Reported by **91** distros on [repology.org](https://repology.org/project/cava). **32** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -100,4 +100,4 @@ Install metadata for cava lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:55:26Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:33:47Z._
