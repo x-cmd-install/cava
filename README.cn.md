@@ -47,7 +47,7 @@ x install cava
 
 ## 流行度
 
-- **Star**: 6,586 · **Fork**: 302 · **开放 issue**: 536 · **贡献者**: 89
+- **Star**: 6,590 · **Fork**: 302 · **开放 issue**: 536 · **贡献者**: 89
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install cava
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 2 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 4 | 1 | 4 | 0 | 12 |
-| 90d | 2026-09-09 | 0 | 4 | 1 | 7 | 0 | 14 |
-| last180d | 2026-06-11 | 1 | 9 | 1 | 16 | 3 | 28 |
-| 360d | 2025-12-13 | 2 | 31 | 1 | 45 | 4 | 86 |
-| last720d | 2024-12-18 | 4 | 57 | 1 | 117 | 4 | 210 |
+| 30d | 2026-11-09 | 0 | 0 | 1 | 2 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 4 | 1 | 4 | 0 | 12 |
+| 90d | 2026-09-10 | 0 | 4 | 1 | 7 | 0 | 14 |
+| last180d | 2026-06-12 | 1 | 9 | 1 | 16 | 3 | 28 |
+| 360d | 2025-12-14 | 2 | 31 | 1 | 45 | 4 | 86 |
+| last720d | 2024-12-19 | 4 | 57 | 1 | 117 | 4 | 210 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install cava
 | [cava-1.0.0.tar.gz](https://github.com/karlstav/cava/releases/download/1.0.0/cava-1.0.0.tar.gz) | 446.7 KiB | `native/unknown` |
 | [cava.apk](https://github.com/karlstav/cava/releases/download/1.0.0/cava.apk) | 18.1 MiB | `other` |
 | [cava_win_x64_install.msi](https://github.com/karlstav/cava/releases/download/1.0.0/cava_win_x64_install.msi) | 1.2 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/cava) 上共有 **91** 个发行版报告此项目。**32** 个 ✅ 已是最新上游版本，**55** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.6.0` | ⚠️ outdated |
+| Debian 14 | `0.6.0` | ⚠️ outdated |
+| Debian 13 | `0.6.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.6.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.6.0` | ⚠️ outdated |
+| Arch | `1.0.0` | ✅ latest |
+| Homebrew | `1.0.0` | ✅ latest |
+| Fedora rawhide | `0.10.2` | ⚠️ outdated |
+| Nix unstable | `1.0.0` | ✅ latest |
+| Void | `1.0.0` | ✅ latest |
+| Alpine edge | `1.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.0.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ cava 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T10:28:09Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T10:39:32Z._
