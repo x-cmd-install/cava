@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,595 · **Forks**: 306 · **Open issues**: 540 · **Contributors**: 91
+- **Stars**: 6,597 · **Forks**: 306 · **Open issues**: 540 · **Contributors**: 91
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 2 | 3 | 3 | 3 |
-| last60d | 2026-10-19 | 0 | 4 | 2 | 5 | 3 | 11 |
-| 90d | 2026-09-19 | 0 | 6 | 2 | 8 | 3 | 17 |
-| last180d | 2026-06-21 | 0 | 11 | 2 | 17 | 6 | 31 |
-| 360d | 2025-12-23 | 2 | 32 | 2 | 45 | 7 | 89 |
-| last720d | 2024-12-28 | 4 | 59 | 2 | 118 | 7 | 213 |
+| 30d | 2026-11-19 | 0 | 2 | 2 | 2 | 3 | 3 |
+| last60d | 2026-10-20 | 0 | 4 | 2 | 5 | 3 | 11 |
+| 90d | 2026-09-20 | 0 | 6 | 2 | 8 | 3 | 17 |
+| last180d | 2026-06-22 | 0 | 11 | 2 | 17 | 5 | 31 |
+| 360d | 2025-12-24 | 2 | 32 | 2 | 44 | 7 | 89 |
+| last720d | 2024-12-29 | 4 | 58 | 2 | 118 | 7 | 213 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cava lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:43:01Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:34:53Z._
