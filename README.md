@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,616 · **Forks**: 312 · **Open issues**: 545 · **Contributors**: 92
+- **Stars**: 6,620 · **Forks**: 313 · **Open issues**: 546 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 225 · **Open PRs**: 6 · **Closed issues**: 531 · **Open issues**: 14 · **Commits**: 1188
+- **Releases**: 34 · **Merged PRs**: 225 · **Open PRs**: 6 · **Closed issues**: 531 · **Open issues**: 15 · **Commits**: 1188
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 3 | 6 | 3 | 6 | 4 |
-| last60d | 2026-10-29 | 0 | 5 | 6 | 6 | 6 | 7 |
-| 90d | 2026-09-29 | 0 | 8 | 6 | 7 | 6 | 17 |
-| last180d | 2026-07-01 | 0 | 10 | 6 | 16 | 7 | 26 |
-| 360d | 2026-01-02 | 2 | 34 | 6 | 44 | 10 | 84 |
-| last720d | 2025-01-07 | 4 | 60 | 6 | 119 | 10 | 213 |
+| 30d | 2026-11-29 | 0 | 3 | 6 | 3 | 7 | 4 |
+| last60d | 2026-10-30 | 0 | 5 | 6 | 6 | 7 | 7 |
+| 90d | 2026-09-30 | 0 | 8 | 6 | 7 | 7 | 17 |
+| last180d | 2026-07-02 | 0 | 9 | 6 | 16 | 8 | 26 |
+| 360d | 2026-01-03 | 2 | 34 | 6 | 44 | 11 | 84 |
+| last720d | 2025-01-08 | 4 | 60 | 6 | 119 | 11 | 213 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 | [cava-1.0.0.tar.gz](https://github.com/karlstav/cava/releases/download/1.0.0/cava-1.0.0.tar.gz) | 446.7 KiB | `native/unknown` |
 | [cava.apk](https://github.com/karlstav/cava/releases/download/1.0.0/cava.apk) | 18.1 MiB | `other` |
 | [cava_win_x64_install.msi](https://github.com/karlstav/cava/releases/download/1.0.0/cava_win_x64_install.msi) | 1.2 MiB | `other` |
+
+## Distribution status
+
+Reported by **89** distros on [repology.org](https://repology.org/project/cava). **31** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.6.0` | ⚠️ outdated |
+| Debian 14 | `0.6.0` | ⚠️ outdated |
+| Debian 13 | `0.6.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.6.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.6.0` | ⚠️ outdated |
+| Arch | `1.0.0` | ✅ latest |
+| Homebrew | `1.0.0` | ✅ latest |
+| Fedora rawhide | `0.10.2` | ⚠️ outdated |
+| Nix unstable | `1.0.0` | ✅ latest |
+| Void | `1.0.0` | ✅ latest |
+| Alpine edge | `1.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.0.0` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for cava lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:33:23Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:34:44Z._
