@@ -1,11 +1,48 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: chimera
+  subrepo: user
+  srcname: cava
+  binname: cava-doc
+  visiblename: cava-doc
+  version: 1.0.0
+  origversion: 1.0.0-r0
+  status: newest
+  summary: Console-based audio visualiser (documentation)
+  licenses:
+    - MIT
+- repo: aosc
+  srcname: app-multimedia/cava
+  binname: cava
+  visiblename: cava
+  version: 1.0.0
+  origversion: null
+  status: newest
+  summary: Console-based Audio Visualizer for Alsa (MPD and Pulseaudio)
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - sound
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: cava
   binnames:
     - libcava-java
   visiblename: cava
   version: 0.6.0
   origversion: 0.6.0-2
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - hans@eds.org
+  categories:
+    - java
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: cava
+  binnames:
+    - libcava-java
+  visiblename: cava
+  version: 0.6.0
+  origversion: 0.6.0-1.1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -27,11 +64,11 @@
   binname: cava
   visiblename: cava
   version: 1.0.0
-  origversion: 1.0.0-r0
+  origversion: 1.0.0-r1
   status: newest
   summary: Console-based Audio Visualizer
   maintainers:
-    - galen@galenabell.com
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alt_p11
@@ -66,18 +103,6 @@
     - MIT
   categories:
     - Sound
-- repo: aosc
-  srcname: app-multimedia/cava
-  binname: cava
-  visiblename: cava
-  version: 1.0.0
-  origversion: null
-  status: newest
-  summary: Console-based Audio Visualizer for Alsa (MPD and Pulseaudio)
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - sound
 - repo: arch
   subrepo: extra
   srcname: cava
@@ -121,17 +146,6 @@
   origversion: 1.0.0-r0
   status: newest
   summary: Console-based audio visualiser
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: cava
-  binname: cava-doc
-  visiblename: cava-doc
-  version: 1.0.0
-  origversion: 1.0.0-r0
-  status: newest
-  summary: Console-based audio visualiser (documentation)
   licenses:
     - MIT
 - repo: debian_11
@@ -226,6 +240,20 @@
   visiblename: cava
   version: 0.6.0
   origversion: 0.6.0-1.1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - hans@eds.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: cava
+  binnames:
+    - libcava-java
+  visiblename: cava
+  version: 0.6.0
+  origversion: 0.6.0-2
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -359,20 +387,6 @@
 - repo: gentoo
   srcname: media-sound/cava
   visiblename: media-sound/cava
-  version: 0.10.7
-  origversion: null
-  status: legacy
-  summary: Console-based Audio Visualizer for Alsa
-  maintainers:
-    - ionen@gentoo.org
-  licenses:
-    - MIT
-    - Unlicense
-  categories:
-    - media-sound
-- repo: gentoo
-  srcname: media-sound/cava
-  visiblename: media-sound/cava
   version: 1.0.0
   origversion: null
   status: newest
@@ -438,26 +452,40 @@
   status: outdated
   maintainers:
     - mederimmedeiros@proton.me
+- repo: raspbian_stable
+  subrepo: main
+  srcname: cava
+  binnames:
+    - libcava-java
+  visiblename: cava
+  version: 0.6.0
+  origversion: 0.6.0-2
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - hans@eds.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: cava
+  binnames:
+    - libcava-java
+  visiblename: cava
+  version: 0.6.0
+  origversion: 0.6.0-2
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - hans@eds.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: media-sound/cava
   visiblename: media-sound/cava
   version: 0.10.4
   origversion: null
   status: outdated
-  summary: Console-based Audio Visualizer for Alsa
-  maintainers:
-    - ionen@gentoo.org
-  licenses:
-    - MIT
-    - Unlicense
-  categories:
-    - media-sound
-- repo: liguros_develop
-  srcname: media-sound/cava
-  visiblename: media-sound/cava
-  version: 0.10.7
-  origversion: null
-  status: legacy
   summary: Console-based Audio Visualizer for Alsa
   maintainers:
     - ionen@gentoo.org
@@ -529,7 +557,7 @@
   binname: cava
   visiblename: cava
   version: 1.0.0
-  origversion: 1.0.0-1
+  origversion: 1.0.0-2
   status: newest
   summary: Console-based Audio Visualizer with support for multiple backends
   licenses:
@@ -839,62 +867,6 @@
     - hans@eds.org
   categories:
     - java
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: cava
-  binnames:
-    - libcava-java
-  visiblename: cava
-  version: 0.6.0
-  origversion: 0.6.0-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - hans@eds.org
-  categories:
-    - java
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: cava
-  binnames:
-    - libcava-java
-  visiblename: cava
-  version: 0.6.0
-  origversion: 0.6.0-1.1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - hans@eds.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: cava
-  binnames:
-    - libcava-java
-  visiblename: cava
-  version: 0.6.0
-  origversion: 0.6.0-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - hans@eds.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: cava
-  binnames:
-    - libcava-java
-  visiblename: cava
-  version: 0.6.0
-  origversion: 0.6.0-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - hans@eds.org
-  categories:
-    - misc
 - repo: rosa_13
   subrepo: contrib/release
   srcname: cava
@@ -1110,17 +1082,16 @@
     - hans@eds.org
   categories:
     - universe/misc
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: cava
-  binname: xava
-  visiblename: xava
-  version: 1.0.0
-  origversion: 1.0.0_1
-  status: newest
-  summary: Audio Visualizer for ALSA (transitional dummy package)
+- repo: vaur
+  srcname: cava-git
+  binname: cava-git
+  visiblename: cava-git
+  version: r1136.20a5997
+  origversion: r1136.20a5997-2
+  status: rolling
+  summary: Console-based Audio Visualizer for Alsa. Development version.
   maintainers:
-    - dem.procopiou@gmail.com
+    - yurakaii@aur
   licenses:
     - MIT
 - repo: void_x86_64
@@ -1149,6 +1120,19 @@
     - dem.procopiou@gmail.com
   licenses:
     - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: cava
+  binname: xava
+  visiblename: xava
+  version: 1.0.0
+  origversion: 1.0.0_1
+  status: newest
+  summary: Audio Visualizer for ALSA (transitional dummy package)
+  maintainers:
+    - dem.procopiou@gmail.com
+  licenses:
+    - MIT
 - repo: vylen
   subrepo: community
   srcname: cava
@@ -1159,12 +1143,3 @@
   summary: Console-based Audio Visualizer with support for multiple backends
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q114756218
-  visiblename: C.A.V.A.
-  version: 1.0.0
-  origversion: null
-  status: newest
-  summary: free and open-source console-based audio visualization software
-  licenses:
-    - MIT License
