@@ -14,13 +14,13 @@ x install cava
 
 ## 代码洞察
 
-合计: **10,583** 行代码（覆盖前 5 种语言、共 **80** 个文件）。
+合计: **10,760** 行代码（覆盖前 5 种语言、共 **80** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 7,210 | 447 | 1,193 | 23 |
+| C | 7,329 | 470 | 1,213 | 23 |
 | Glsl | 970 | 140 | 267 | 14 |
-| CHeader | 818 | 309 | 168 | 25 |
+| CHeader | 875 | 319 | 166 | 25 |
 | ObjectiveC | 350 | 0 | 71 | 1 |
 | Xml | 301 | 0 | 21 | 17 |
 
@@ -42,27 +42,27 @@ x install cava
 ## 发布
 
 - **最新版本**: `1.0.0` (2026-06-13)
-- **最近提交**: 2026-12-19
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 6,620 · **Fork**: 313 · **开放 issue**: 546 · **贡献者**: 92
+- **Star**: 6,620 · **Fork**: 313 · **开放 issue**: 546 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 225 · **开放 PR**: 6 · **已关闭 issue**: 531 · **开放 issue**: 15 · **提交数**: 1188
+- **发布数**: 34 · **已合并 PR**: 230 · **开放 PR**: 1 · **已关闭 issue**: 535 · **开放 issue**: 11 · **提交数**: 1200
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 3 | 6 | 3 | 7 | 4 |
-| last60d | 2026-10-30 | 0 | 5 | 6 | 6 | 7 | 7 |
-| 90d | 2026-09-30 | 0 | 8 | 6 | 7 | 7 | 17 |
-| last180d | 2026-07-02 | 0 | 9 | 6 | 16 | 8 | 26 |
-| 360d | 2026-01-03 | 2 | 34 | 6 | 44 | 11 | 84 |
-| last720d | 2025-01-08 | 4 | 60 | 6 | 119 | 11 | 213 |
+| 30d | 2026-11-30 | 0 | 8 | 1 | 7 | 3 | 15 |
+| last60d | 2026-10-31 | 0 | 10 | 1 | 10 | 3 | 19 |
+| 90d | 2026-10-01 | 0 | 13 | 1 | 11 | 3 | 29 |
+| last180d | 2026-07-03 | 0 | 14 | 1 | 20 | 4 | 38 |
+| 360d | 2026-01-04 | 2 | 38 | 1 | 48 | 7 | 96 |
+| last720d | 2025-01-09 | 4 | 65 | 1 | 123 | 7 | 225 |
 
 ## Release 资产
 
@@ -71,25 +71,6 @@ x install cava
 | [cava-1.0.0.tar.gz](https://github.com/karlstav/cava/releases/download/1.0.0/cava-1.0.0.tar.gz) | 446.7 KiB | `native/unknown` |
 | [cava.apk](https://github.com/karlstav/cava/releases/download/1.0.0/cava.apk) | 18.1 MiB | `other` |
 | [cava_win_x64_install.msi](https://github.com/karlstav/cava/releases/download/1.0.0/cava_win_x64_install.msi) | 1.2 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cava) 上共有 **89** 个发行版报告此项目。**31** 个 ✅ 已是最新上游版本，**55** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.6.0` | ⚠️ outdated |
-| Debian 14 | `0.6.0` | ⚠️ outdated |
-| Debian 13 | `0.6.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.6.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.6.0` | ⚠️ outdated |
-| Arch | `1.0.0` | ✅ latest |
-| Homebrew | `1.0.0` | ✅ latest |
-| Fedora rawhide | `0.10.2` | ⚠️ outdated |
-| Nix unstable | `1.0.0` | ✅ latest |
-| Void | `1.0.0` | ✅ latest |
-| Alpine edge | `1.0.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.0.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -100,4 +81,4 @@ cava 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T06:34:45Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T05:40:23Z._
