@@ -26,13 +26,13 @@ x install cava
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.6 / 10**
+总评分: **3.8 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 9/25 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install cava
 
 ## 流行度
 
-- **Star**: 6,620 · **Fork**: 313 · **开放 issue**: 546 · **贡献者**: 96
+- **Star**: 6,621 · **Fork**: 315 · **开放 issue**: 546 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 230 · **开放 PR**: 1 · **已关闭 issue**: 535 · **开放 issue**: 11 · **提交数**: 1200
+- **发布数**: 34 · **已合并 PR**: 230 · **开放 PR**: 2 · **已关闭 issue**: 535 · **开放 issue**: 11 · **提交数**: 1200
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 8 | 1 | 7 | 3 | 15 |
-| last60d | 2026-10-31 | 0 | 10 | 1 | 10 | 3 | 19 |
-| 90d | 2026-10-01 | 0 | 13 | 1 | 11 | 3 | 29 |
-| last180d | 2026-07-03 | 0 | 14 | 1 | 20 | 4 | 38 |
-| 360d | 2026-01-04 | 2 | 38 | 1 | 48 | 7 | 96 |
-| last720d | 2025-01-09 | 4 | 65 | 1 | 123 | 7 | 225 |
+| 30d | 2026-12-01 | 0 | 8 | 2 | 7 | 3 | 15 |
+| last60d | 2026-11-01 | 0 | 10 | 2 | 9 | 3 | 19 |
+| 90d | 2026-10-02 | 0 | 13 | 2 | 11 | 3 | 29 |
+| last180d | 2026-07-04 | 0 | 14 | 2 | 20 | 4 | 38 |
+| 360d | 2026-01-05 | 2 | 38 | 2 | 47 | 7 | 96 |
+| last720d | 2025-01-10 | 4 | 65 | 2 | 123 | 7 | 225 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ cava 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:40:23Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T05:41:44Z._
