@@ -14,11 +14,11 @@ x install cava
 
 ## Code insight
 
-Total: **10,760** lines of code across **80** files in the top 5 languages.
+Total: **10,767** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 7,329 | 470 | 1,213 | 23 |
+| C | 7,336 | 471 | 1,213 | 23 |
 | Glsl | 970 | 140 | 267 | 14 |
 | CHeader | 875 | 319 | 166 | 25 |
 | ObjectiveC | 350 | 0 | 71 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.0` (2026-06-13)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 6,621 · **Forks**: 315 · **Open issues**: 546 · **Contributors**: 96
+- **Stars**: 6,625 · **Forks**: 315 · **Open issues**: 546 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 230 · **Open PRs**: 2 · **Closed issues**: 535 · **Open issues**: 11 · **Commits**: 1200
+- **Releases**: 34 · **Merged PRs**: 231 · **Open PRs**: 1 · **Closed issues**: 536 · **Open issues**: 10 · **Commits**: 1201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 8 | 2 | 7 | 3 | 15 |
-| last60d | 2026-11-01 | 0 | 10 | 2 | 9 | 3 | 19 |
-| 90d | 2026-10-02 | 0 | 13 | 2 | 11 | 3 | 29 |
-| last180d | 2026-07-04 | 0 | 14 | 2 | 20 | 4 | 38 |
-| 360d | 2026-01-05 | 2 | 38 | 2 | 47 | 7 | 96 |
-| last720d | 2025-01-10 | 4 | 65 | 2 | 123 | 7 | 225 |
+| 30d | 2026-12-02 | 0 | 9 | 1 | 8 | 2 | 16 |
+| last60d | 2026-11-02 | 0 | 11 | 1 | 10 | 2 | 20 |
+| 90d | 2026-10-03 | 0 | 14 | 1 | 12 | 2 | 30 |
+| last180d | 2026-07-05 | 0 | 15 | 1 | 21 | 3 | 39 |
+| 360d | 2026-01-06 | 2 | 39 | 1 | 48 | 6 | 97 |
+| last720d | 2025-01-11 | 4 | 66 | 1 | 124 | 6 | 226 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cava lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:41:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:00:32Z._
